@@ -1,0 +1,6 @@
+{
+  "name": "JM Vistec Product & Price Database",
+  "description": "Centralized B2B Product Information, Supplier Price List, Inventory Availability, and Audit Management System for JM Vistec.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
